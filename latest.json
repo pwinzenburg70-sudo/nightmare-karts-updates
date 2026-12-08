@@ -1,9 +1,9 @@
 {
   "package": "de.nightmarekarts.android",
-  "version_code": 19,
-  "version_name": "1.8",
-  "url": "https://github.com/pwinzenburg70-sudo/nightmare-karts-updates/releases/download/v1.8/nightmare-karts.apk",
-  "sha256": "b4b5e07d33afddc2e8e39dced8b38a9bf5e79732cfb8b3ed20a4fd5f66ace97d",
-  "size": 84943538,
+  "version_code": 20,
+  "version_name": "1.8.1",
+  "url": "https://github.com/pwinzenburg70-sudo/nightmare-karts-updates/releases/download/v1.8.1/nightmare-karts.apk",
+  "sha256": "da332d88c37835db8d51dc685910fdf85047443b15081c4f001a6a9a7c847554",
+  "size": 84939442,
   "signer_sha256": "e0d42c24734f07a9ceece64e0aa425cd25b22346b069bc44421bde1612f7d2d2"
 }
